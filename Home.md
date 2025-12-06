@@ -53,8 +53,17 @@ Here you can find a detailed list of my publications, including abstracts and li
 - academic website: https://www.michelecaponigro.it/
 - https://michelecaponigro.github.io/
 
+## 📥 My Preprints on arXiv
+
+You can find and download all my preprints on arXiv by visiting my author search page:
+
+🔗 [View and download my preprints on arXiv](https://arxiv.org/search/?query=michele+caponigro&searchtype=all&source=header)
+
+
+
 ## 📅 Conferences and Events
 - **Conference 1** (Year): Presentation title, location.
 - **Conference 2** (Year): Presentation title, location.
+
 
 
