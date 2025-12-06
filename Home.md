@@ -1,0 +1,54 @@
+# Home - Michele Caponigro
+
+**Welcome to my Academic Wiki!**
+
+This space is dedicated to documenting my research activities, publications, and academic projects.
+
+---
+
+## 📚 Publications
+
+### List of My Scientific Papers
+Here you can find a detailed list of my publications, including abstracts and links to full papers.
+
+| Paper Title | Journal/Conference | Year | Link |
+|-------------|--------------------|------|------|
+| [Paper Title 1](#) | *Journal Name 1* | 2025 | [DOI/PDF](#) |
+| [Paper Title 2](#) | *Journal Name 2* | 2024 | [DOI/PDF](#) |
+
+---
+
+## 🔬 Research Projects
+
+### Project 1: [Project Name]
+- **Description**: Brief overview of the project's objectives and outcomes.
+- **Role**: My specific contributions.
+- **Collaborators**: List of collaborators and involved institutions.
+- **Results**: Links to publications, datasets, or developed software.
+
+### Project 2: [Project Name]
+- **Description**: ...
+- **Role**: ...
+- **Collaborators**: ...
+- **Results**: ...
+
+---
+
+## 📊 Data and Resources
+- **Datasets**: [Link to public datasets](#)
+- **Software**: [Link to GitHub repositories of developed software](#)
+
+---
+
+## 📞 Contact Information
+- **Email**: [michele.caponigro @ gmail.com)
+- **Academic Profiles**: [Google Scholar](#), [ORCID](#), [ResearchGate](#)
+- **Social Media**: [LinkedIn](#)
+
+---
+
+## 📅 Conferences and Events
+- **Conference 1** (Year): Presentation title, location.
+- **Conference 2** (Year): Presentation title, location.
+
+
