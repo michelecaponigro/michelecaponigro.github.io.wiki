@@ -44,7 +44,7 @@ Here you can find a detailed list of my publications, including abstracts and li
 - **Email**: [michele.caponigro @ gmail.com)
 - **Academic Profiles**: [Google Scholar](#), [ORCID](#), [ResearchGate](#)
 - **Social Media**: [LinkedIn](#)
-
+- academic website: https://www.michelecaponigro.it/
 ---
 
 ## 📅 Conferences and Events
