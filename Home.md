@@ -40,13 +40,18 @@ Here you can find a detailed list of my publications, including abstracts and li
 
 ---
 
-## 📞 Contact Information
+
+## 📞 Contact Information & Academic Profiles
+
+- **Google Scholar**: [Michele Caponigro](https://scholar.google.com/scholar?hl=it&as_sdt=0%2C5&q=michele+caponigro&btnG=)
+- **ResearchGate**: [Michele Caponigro](https://www.researchgate.net/profile/Michele-Caponigro)
+- **ORCID**: [0000-0002-1719-4548](https://orcid.org/0000-0002-1719-4548)
+- **PhilPeople**: [Michele Caponigro](https://philpeople.org/profiles/michele-caponigro)
+- **PhilPapers**: [Michele Caponigro](https://philpapers.org/)
+
 - **Email**: [michele.caponigro @ gmail.com)
-- **Academic Profiles**: [Google Scholar](#), [ORCID](#), [ResearchGate](#)
-- **Social Media**: [LinkedIn](#)
 - academic website: https://www.michelecaponigro.it/
 - https://michelecaponigro.github.io/
----
 
 ## 📅 Conferences and Events
 - **Conference 1** (Year): Presentation title, location.
