@@ -45,6 +45,7 @@ Here you can find a detailed list of my publications, including abstracts and li
 - **Academic Profiles**: [Google Scholar](#), [ORCID](#), [ResearchGate](#)
 - **Social Media**: [LinkedIn](#)
 - academic website: https://www.michelecaponigro.it/
+- https://michelecaponigro.github.io/
 ---
 
 ## 📅 Conferences and Events
